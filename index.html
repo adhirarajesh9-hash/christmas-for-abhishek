@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Merry Christmas Abhishek ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+  background: linear-gradient(to bottom, #0f2027, #203a43, #2c5364);
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+  z-index: 2;
+}
+
+h1 {
+  font-size: 2.7rem;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 10px red; }
+  to { text-shadow: 0 0 25px pink; }
+}
+
+p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-top: 12px;
+}
+
+button {
+  margin-top: 25px;
+  padding: 12px 30px;
+  font-size: 16px;
+  border: none;
+  border-radius: 30px;
+  background: crimson;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 0 15px crimson;
+}
+
+button:hover {
+  background: hotpink;
+}
+
+/* Snow */
+.snowflake {
+  position: fixed;
+  top: -10px;
+  color: white;
+  user-select: none;
+  pointer-events: none;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  to { transform: translateY(100vh); }
+}
+
+/* Hearts */
+.heart {
+  position: fixed;
+  bottom: -10px;
+  color: pink;
+  font-size: 18px;
+  animation: floatUp linear infinite;
+  pointer-events: none;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-100vh);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>🎄 Merry Christmas, Abhishek ❤️</h1>
+
+  <p>
+    Some people walk into our lives quietly, yet leave the deepest impact.
+    Your presence is truly mesmerizing — the way you think, the way you understand,
+    and the calm you bring is something rare and beautiful.
+  </p>
+
+  <p>
+    You have a pure soul, a kind heart, and a way of understanding me that makes
+    me feel seen and safe. You are not just important to me —
+    you are special in a way words can barely describe.
+  </p>
+
+  <p>
+    This Christmas, I just want you to know how much you mean to me,
+    how grateful I am for you, and how lucky I feel to have you in my life. ❤️
+  </p>
+
+  <p><b>— From someone who truly cares</b></p>
+
+  <button onclick="openGift()">Open Your Gift 🎁</button>
+</div>
+
+<script>
+function openGift() {
+  alert("❤️ Merry Christmas Abhishek ❤️\nYou are deeply valued, today and always.");
+}
+
+// Snow
+function snow() {
+  const s = document.createElement("div");
+  s.className = "snowflake";
+  s.innerHTML = "❄";
+  s.style.left = Math.random()*100 + "vw";
+  s.style.fontSize = Math.random()*20 + 10 + "px";
+  s.style.animationDuration = Math.random()*3 + 2 + "s";
+  document.body.appendChild(s);
+  setTimeout(()=>s.remove(),5000);
+}
+setInterval(snow,200);
+
+// Hearts
+function heart() {
+  const h = document.createElement("div");
+  h.className = "heart";
+  h.innerHTML = "❤️";
+  h.style.left = Math.random()*100 + "vw";
+  h.style.animationDuration = Math.random()*4 + 3 + "s";
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),7000);
+}
+setInterval(heart,400);
+</script>
+
+</body>
+  </html>
